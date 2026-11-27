@@ -1,30 +1,28 @@
-<div align="center">
+ <div align="center">
 
-# 👋 Hi there, I'm Aayush Kumar Sah
+# 👋 Hi, I'm Aayush Kumar Sah
 
-### 🎓 B.Tech in Computer Science & Engineering – Final Year
-### 📍 Nepal
+### Full Stack Developer | Deep Learning Explorer | Linux, Cloud & DevOps Enthusiast
+
+🎓 B.Tech in Computer Science & Engineering — Final Year
+
+📍 Nepal
 
 <a href="https://git.io/typing-svg">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3F51B5&center=true&vCenter=true&width=500&lines=Full+Stack+Web+Developer;Machine+Learning+Researcher;Tech+Enthusiast;Building+Scalable+Apps;Low+Level+Development;Student+Researcher" 
-    alt="Typing SVG" 
-  />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Deep+Learning+Explorer;Linux%2C+Cloud+%26+DevOps+Enthusiast;Exploring+Cryptography+%26+Cybersecurity;Building+Practical+Software" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<p align="center">
-  <a href="https://sahaayush.com.np">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/aayush-sah-9076a5299/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aayushsah269@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<a href="https://sahaayush.com.np">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/aayush-sah-9076a5299/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:aayushsah269@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
@@ -32,110 +30,192 @@
 
 ## 🚀 About Me
 
-I'm a **Full Stack Developer** who loves building scalable, interactive, and user‑friendly web applications. I enjoy learning new technologies, experimenting with ideas, and turning concepts into production‑ready projects. Recently, I have also stepped into **Machine Learning**, exploring model building, CNNs, and data-driven applications.
+I'm a Computer Science student and Full Stack Developer who enjoys building practical software and understanding how systems work.
 
-**Some things I genuinely enjoy:**
-* 🧩 Solving real-world problems.
-* 🚀 Deploying full‑stack apps.
-* 📊 Working with data.
-* 📈 Continuously improving my craft.
+My interests have expanded into Linux, cloud infrastructure, and DevOps, where I'm learning about system administration, networking, deployment, and automation. I'm also a Deep Learning Explorer, experimenting with neural networks, computer vision, and model development.
+
+I enjoy learning by building projects, experimenting with technologies, and solving real-world problems.
+
+- 💻 Building full-stack applications and backend services.
+- 🐧 Exploring Linux, cloud infrastructure, and DevOps.
+- 🤖 Experimenting with deep learning and computer vision.
+- 🔐 Exploring cryptography and cybersecurity fundamentals.
+- ☁️ Learning cloud deployment, automation, and infrastructure management.
 
 ---
 
-## 🛠️ Skills & Technologies
-
 <div align="center">
 
-### **Languages**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+## 🛠️ Tech Stack
 
-### **Frameworks & Libraries**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+### Languages
 
-### **Databases & Backend**
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
 
-### **Machine Learning & Data Science**
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+### Backend & Web Development
 
-### **Tools & DevOps**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7c3aed?style=for-the-badge&logo=obsidian&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+### Databases & Data
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+</p>
+
+### Linux, Cloud & DevOps
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### Deep Learning & Computer Vision
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+</p>
 
 </div>
 
 ---
 
-## 📂 Notable Projects
+## 📂 Featured Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 🔐 **Secure Admin Panel** | Management system with auth, image uploads, and role-based control. | React, Node, MySQL |
-| 💬 **Real-time Chat App** | Live messaging platform with typing indicators and instant updates. | MERN, Socket.io |
-| 🌐 **Portfolio Website** | Fully responsive personal portfolio showcasing my journey. | React, TailwindCSS |
-| 📊 **Data Analysis Dashboard** | Backend for analytics visuals utilizing data science libraries. | FastAPI, Pandas |
-| ✍️ **Blog Platform** | SEO-optimized blogging site with Markdown support and SSR. | Next.js |
-| 🔢 **ML Experiments** | Digit‑classification CNN models, regression models, and visualizations. | Python, TensorFlow |
-
-> *More projects coming soon...*
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🐧 LinuxScope</h3>
+      <p>A lightweight Linux system monitoring dashboard for viewing CPU, memory, disk usage, processes, services, logs, and running applications.</p>
+      <p><strong>Stack:</strong> Python, FastAPI, HTML, JavaScript, Tailwind CSS</p>
+    </td>
+    <td width="50%">
+      <h3>📡 Uptime Monitor</h3>
+      <p>A lightweight monitoring platform for checking service availability, tracking uptime, and learning about production monitoring.</p>
+      <p><strong>Stack:</strong> Python, FastAPI, HTML, JavaScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🎥 MultiCam 3D</h3>
+      <p>An experimental multi-camera system for streaming camera feeds and exploring camera calibration and 3D reconstruction.</p>
+      <p><strong>Stack:</strong> FastAPI, WebRTC, WebSockets</p>
+    </td>
+    <td width="50%">
+      <h3>🏥 Hospital Management System</h3>
+      <p>A healthcare portal with doctor-patient workflows, clinic administration, and prescription digitization using OCR.</p>
+      <p><strong>Stack:</strong> Next.js, Node.js, Azure Document Intelligence</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🧠 Deep Learning Experiments</h3>
+      <p>CNN experiments, image classification, model evaluation, and computer vision experiments involving neural networks.</p>
+      <p><strong>Stack:</strong> Python, PyTorch, TensorFlow, OpenCV</p>
+    </td>
+    <td width="50%">
+      <h3>🌐 Portfolio Website</h3>
+      <p>My personal portfolio showcasing projects, technical interests, and development journey.</p>
+      <p><strong>Stack:</strong> HTML, CSS, JavaScript</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## ⭐ Highlights & Journey
+## 🔬 Technical Interests
 
-Here is a snapshot of my technical milestones:
+### 🐧 Linux, Cloud & DevOps
 
-* ✅ Built and deployed multiple **MERN full‑stack applications** from scratch.
-* 🎵 Created a **production-ready audio streaming platform** with PHP, MySQL, and advanced JS.
-* 🚀 Successfully deployed MERN apps on **Render** by resolving complex build issues.
-* 🧠 Comfortable with **Data Structures, OS concepts, DBMS, and Java OOPs**.
-* 🤖 Actively exploring **Machine Learning and Computer Vision** projects.
-* 🛍️ Delivered a live full‑stack project for a client (fashion e‑commerce website).
-* 💼 Preparing for software engineering roles through hands‑on project building.
-* 📝 Aiming to publish ML + Web integrated projects to demonstrate hybrid skillsets.
+Exploring Linux system administration, networking, cloud infrastructure, deployment, CI/CD pipelines, and automation.
 
----
+### 🤖 Deep Learning & Computer Vision
 
-## 💭 Philosophy
+Experimenting with neural networks, CNN architectures, image classification, and computer vision applications.
 
-> *"Stay curious and keep learning."*
+### 🔐 Cryptography & Cybersecurity
 
-* **Build even when you're not fully ready.**
-* **Push every meaningful progress** — consistency compounds.
-* **Take breaks;** clarity comes from rest.
-* **Community, discussions, and asking questions** accelerate growth.
+Learning cryptographic concepts, secure communication, network security, and cybersecurity fundamentals.
+
+### 💻 Backend Engineering
+
+Building REST APIs, database-backed applications, authentication systems, and maintainable backend services.
 
 ---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-### 📊 GitHub Stats
+<a href="https://github.com/Aayushsah6969">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Aayushsah6969&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Aayush's GitHub Statistics" />
+</a>
+<a href="https://github.com/Aayushsah6969">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayushsah6969&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</a>
 
-![Aayush's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aayushsah6969&show_icons=true&theme=radical&hide_border=true)
+<br/>
+
+<a href="https://github.com/Aayushsah6969">
+  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Aayushsah6969&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://sahaayush.com.np">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/aayush-sah-9076a5299/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:aayushsah269@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/>
+
+<i>"Stay curious. Keep building. Understand how things work."</i>
 
 </div>
