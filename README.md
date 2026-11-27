@@ -2,14 +2,14 @@
 
 # 👋 Hi, I'm Aayush Kumar Sah
 
-### Full Stack Developer | Deep Learning Explorer | Linux, Cloud & DevOps Enthusiast
+### Full Stack Engineer | Deep Learning Explorer | Linux, Cloud & DevOps Enthusiast
 
 🎓 B.Tech in Computer Science & Engineering — Final Year
 
 📍 Nepal
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Deep+Learning+Explorer;Linux%2C+Cloud+%26+DevOps+Enthusiast;Exploring+Cryptography+%26+Cybersecurity;Building+Practical+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer;Deep+Learning+Explorer;Linux%2C+Cloud+%26+DevOps+Enthusiast;Exploring+Cryptography+%26+Cybersecurity;Building+Practical+Software" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 <a href="https://www.linkedin.com/in/aayush-sah-9076a5299/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:aayushsah269@gmail.com">
+<a href="mailto:aayush.k.sah@outlook.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
@@ -30,7 +30,7 @@
 
 ## 🚀 About Me
 
-I'm a Computer Science student and Full Stack Developer who enjoys building practical software and understanding how systems work.
+I'm a Computer Science student and Full Stack Engineer who enjoys building practical software and understanding how systems work.
 
 My interests have expanded into Linux, cloud infrastructure, and DevOps, where I'm learning about system administration, networking, deployment, and automation. I'm also a Deep Learning Explorer, experimenting with neural networks, computer vision, and model development.
 
@@ -210,7 +210,7 @@ Building REST APIs, database-backed applications, authentication systems, and ma
 <a href="https://www.linkedin.com/in/aayush-sah-9076a5299/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:aayushsah269@gmail.com">
+<a href="mailto:aayush.k.sah@outlook.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
